@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<style>
+  /* 画面のサイズと基本デザイン */
+  body { width: 300px; font-family: sans-serif; padding: 15px; background: #f4f4f4; }
+  
+  /* タイトル */
+  h3 { margin: 0 0 15px; font-size: 16px; color: #333; text-align: center; border-bottom: 2px solid #ddd; padding-bottom: 10px;}
+  
+  /* 録音ボタン（主役なので大きく！） */
+  #btn_rec { 
+    width: 100%; padding: 15px; 
+    border: none; border-radius: 8px; font-weight: bold; cursor: pointer;
+    font-size: 16px; transition: 0.2s;
+    background: #ff4d4d; color: white; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  #btn_rec:hover { background: #e60000; transform: translateY(-1px); }
+  
+  /* 録音中のアニメーション（赤く点滅） */
+  #btn_rec.recording { background: #333; animation: pulse 1.5s infinite; }
+
+  /* 状態表示（聞いています...など） */
+  #status { margin-top: 15px; font-size: 12px; color: #666; text-align: center; min-height: 1.5em;}
+  
+  /* 入力された文字のプレビュー画面 */
+  #preview { 
+    margin-top: 10px; padding: 10px; background: #fff; border: 1px solid #ccc; 
+    border-radius: 4px; font-size: 12px; color: #333; min-height: 60px; white-space: pre-wrap;
+  }
+  
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.7; } 100% { opacity: 1; } }
+</style>
+</head>
+<body>
+  <h3>Asuka Voice <span style="font-size:10px; color:#888;">Dictionary Mode</span></h3>
+
+  <button id="btn_rec">🔴 録音開始</button>
+  
+  <div id="status">待機中...</div>
+  <div id="preview">ここに変換結果が出ます</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Asuka AI Voice",
+  "version": "2.0",
+  "description": "VoiceIn不要！あすか辞書搭載・音声入力ツール",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
